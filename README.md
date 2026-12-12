@@ -19,3 +19,6 @@ Java 21, Selenium WebDriver 4.27, TestNG 7.10, Maven, Microsoft Edge
 
 ## Results
 7 automated tests executed: 7 passed, 0 failed.
+## Test Run Evidence
+![Maven build success](screenshots/01_maven_build_success.png)
+![TestNG report](screenshots/02_testng_report.png)
