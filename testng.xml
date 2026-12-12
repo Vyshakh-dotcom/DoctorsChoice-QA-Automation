@@ -1,0 +1,10 @@
+
+<suite name="DoctorsChoiceSuite">
+    <test name="Regression">
+        <classes>
+            <class name="tests.HomePageTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.RegistrationTest"/>
+        </classes>
+    </test>
+</suite>
